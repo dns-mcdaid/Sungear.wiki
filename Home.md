@@ -19,9 +19,6 @@ Sungear enables rapid, visually interactive exploration of large sets of genomic
 * [Radhika Mattoo](https://github.com/radhikamattoo)
 * [Dennis McDaid](https://github.com/RajahBimmy)
 
-### Guide and FAQ
-If you have questions about how to use Sungear, or if it isn't loading properly, check out the sungear [documentation](docs/).
-
 ### Quick Links
 
 To start Sungear with one of our pre-loaded data files, click the corresponding link below. After launching Sungear, you can switch to a different pre-loaded data set using the Sungear menu option File | Load...
